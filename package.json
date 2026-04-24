@@ -1,0 +1,18 @@
+{
+  "name": "quantum-nexus-os",
+  "version": "1.0.0",
+  "description": "AI Tools Directory Platform",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "dev": "nodemon api.js"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "axios": "^1.15.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1",
+    "node-fetch": "^3.3.2"
+  }
+}
